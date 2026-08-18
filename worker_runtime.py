@@ -17,6 +17,7 @@ from timing import CandleClock
 from vision.detector import CandleDetector, DetectorConfig
 from vision.models import Candle
 from vision.tracker import CandleTracker
+from vision.chart_lock import ChartLock
 
 CONFIG = RuntimeConfig()
 
